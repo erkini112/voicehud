@@ -34,10 +34,6 @@ DISCLAIMER: No es seguro que 4 HUDs se ajusten a la disposición del HUD de tu s
 
 El HUD **se adapta automáticamente** a la resolución del cliente, por lo que no necesitas ajustar tamaños manualmente.
 
-## 🖼️ Ejemplo
-![Preview](docs/preview.png)  
-*(Ejemplo del HUD en acción, con barras animadas y modelo del jugador.)*
-
 ## 🛠️ Desarrollo
 El plugin está compuesto por:
 - `sh_plugin.lua` → Registro del plugin y configuración global.
