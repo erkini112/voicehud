@@ -1,4 +1,4 @@
-# VoiceHUD para Helix (Clone Wars / Hogwarts RP)
+# VoiceHUD para Helix
 
 Un plugin de **Helix** que reemplaza el altavoz de voz clásico de Garry’s Mod por un **HUD dinámico y personalizable**.  
 Cuando un jugador habla, aparece un panel con:
